@@ -1,0 +1,1 @@
+{"name":"拾页 · 我的大学档案","short_name":"拾页","description":"个人大学档案和学习日历","lang":"zh-CN","id":"./","display":"standalone","start_url":"./","scope":"./","theme_color":"#f9faf7","background_color":"#f9faf7","icons":[{"src":"./icon-192.png","sizes":"192x192","type":"image/png"},{"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
